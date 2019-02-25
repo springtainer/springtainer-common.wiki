@@ -3,7 +3,7 @@
 * Mac (Docker for Mac)
 * Windows (Docker Toolbox)
 * Windows (Docker for Windows)
-* Docker in Docker
+* Docker in Docker (Only tested on Linux)
 * Linux to Linux
 * Mac to Linux
 * Windows to Linux
