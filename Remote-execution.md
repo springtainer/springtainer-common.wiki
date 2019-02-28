@@ -13,3 +13,6 @@ systemctl daemon-reload && \
 systemctl reload docker.service && \
 systemctl restart docker.service
 ```
+
+# Execute containers on remote hosts
+You have to [set](https://github.com/docker-java/docker-java#properties-docker-javaproperties) set DOCKER_HOST-Property.
