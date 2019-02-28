@@ -15,4 +15,5 @@ systemctl restart docker.service
 ```
 
 # Execute containers on remote hosts
-You have to [set](https://github.com/docker-java/docker-java#properties-docker-javaproperties) set DOCKER_HOST-Property. It is recommended to do this via properties-file.
+You have to [set](https://github.com/docker-java/docker-java#properties-docker-javaproperties) set DOCKER_HOST-Property. 
+It is recommended to do this via properties-file to keep the code untouched.
